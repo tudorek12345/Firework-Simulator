@@ -1,0 +1,41 @@
+FIREWORK SIMULATOR
+Player licence for the free 0.9.3 Windows preview
+
+Please read this agreement before you play. Running the preview means you
+agree to the terms below. If you do not accept them, do not run the game.
+
+HEPERKOO grants you a personal, non-exclusive, non-transferable licence
+to download, install, play and keep a backup of this preview at no cost
+for noncommercial use. You may show your own gameplay and share your own
+screenshots and gameplay recordings for noncommercial purposes. To share
+the game itself, please point other players to the official release.
+
+The game remains proprietary. HEPERKOO and the respective rights holders
+retain their rights in the game and its components. This licence does not
+grant rights to resell the game, distribute modified copies, extract its
+assets for reuse, or use its engine technology in other projects.
+
+Unreal Engine and licensed content
+
+Your permission to use, reproduce, display and publicly perform Epic's
+licensed technology and licensed content is limited to their inclusion
+in this game in object code as an inseparable part of it, and only to
+the extent necessary for the uses this licence permits. You may not
+incorporate that technology or content into any other product, service
+or project.
+
+This development preview is provided as is. To the fullest extent allowed
+by applicable law, HEPERKOO, Epic Games, Inc., and their licensors and
+affiliates expressly disclaim all representations, warranties, conditions
+and liabilities relating to the game, Unreal Engine, Epic's licensed
+technology and licensed content. This includes any implied warranties of
+merchantability, fitness for a particular purpose and non-infringement.
+No one promises uninterrupted operation or compatibility with later builds.
+
+These terms preserve all rights and remedies that applicable law makes
+mandatory and all rights granted to you under separate third-party
+licences. See the Credits folder and NOTICES.txt for acknowledgements
+and third-party terms.
+
+Official releases
+https://github.com/tudorek12345/Firework-Simulator/releases

@@ -1,0 +1,43 @@
+GOLDEN HORIZON     /     WEST QUAY
+
+This optional save contains the nine-cue fireworks show from the trailer.
+The game starts normally without it. The soundtrack and trailer camera cuts
+belong to the film. The show plays with the game's own sound and cameras.
+
+Install the layout
+
+1. Extract the whole ZIP to a new writable folder. Close the game.
+
+2. From the extracted Windows folder, open FireworkSimulator, then Saved,
+   then SaveGames. Create Saved and SaveGames if they do not exist yet.
+   The standard 0.9.3 portable build uses this folder. If you launch with
+   a custom user directory, open Saved\SaveGames there instead.
+
+3. Keep a backup of your existing saves outside the game folder. Look for
+   WestQuay_1.sav, WestQuay_2.sav and WestQuay_3.sav in SaveGames.
+   Choose an empty slot. If all three are in use, stop here and play
+   from a fresh extraction in another folder instead.
+
+4. Copy WestQuay_3.sav from this bonus folder into SaveGames only if
+   slot 3 is free. If you chose slot 1 or 2, make a copy in a temporary
+   folder first. Rename the copy WestQuay_1.sav or WestQuay_2.sav before
+   copying it into SaveGames. Keep the .sav extension. Cancel any prompt
+   to replace an existing file.
+
+Play the show
+
+5. Start FireworkSimulator.exe from the Windows folder. Start at low
+   volume. The show contains flashing lights and sudden loud sounds.
+   F reduces flashes. Some flicker remains.
+
+6. On West Quay press T for Show control. Use F6 to select the slot that
+   matches your filename. Press F9 to load. F5 overwrites the active slot.
+
+7. Check for nine rows across four channels, beginning with two Stage
+   Fountain Gold entries. Press Enter to run the full show. The first
+   cue follows a two-second countdown. Press C to cycle views and H to
+   hide or restore overlays.
+
+The fountains continue after the last aerial burst. Press Backspace to
+stop playback. To start over, open Show control and reload the saved slot.
+For a remix, switch to another empty slot with F6 before saving with F5.
